@@ -1,19 +1,17 @@
-import { cn } from "@/lib/utils";
 import { ReactNode } from "react";
+
+import { cn } from "@/lib/utils";
 
 interface ContainerProps {
   children: ReactNode;
   className?: string;
 }
 
-export function Container({
-  children,
-  className,
-}: ContainerProps) {
+export function Container({ children, className }: ContainerProps) {
   return (
     <div
       className={cn(
-        "mx-auto w-full max-w-7xl px-6 lg:px-8",
+        "mx-auto w-full max-w-[var(--container-max-width)] px-[var(--container-padding-x)]",
         className
       )}
     >

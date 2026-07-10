@@ -1,22 +1,15 @@
-import { cn } from "@/lib/utils";
 import { ReactNode } from "react";
+
+import { cn } from "@/lib/utils";
 
 interface SectionProps {
   children: ReactNode;
   className?: string;
 }
 
-export function Section({
-  children,
-  className,
-}: SectionProps) {
+export function Section({ children, className }: SectionProps) {
   return (
-    <section
-      className={cn(
-        "py-24 lg:py-32",
-        className
-      )}
-    >
+    <section className={cn("py-[var(--section-spacing-y)]", className)}>
       {children}
     </section>
   );
